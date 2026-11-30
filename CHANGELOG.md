@@ -1,3 +1,8 @@
+## [0.5.0] - 2026-11-30
+### Added
+- Milestone 5 retrieval backend (`src/retrieval/`): configuration models, schemas, abstract interfaces, `BGEEmbeddingModel`, `QdrantDenseRetriever`, `BM25SparseRetriever`, `ReciprocalRankFusion`, `NoOpReranker`/`CrossEncoderReranker`, `PayloadMetadataFilter`, and `HybridRetrievalPipeline`.
+- Unit and integration tests in `tests/test_retrieval.py` alongside `tests/test_ingestion.py`.
+- Milestone 5 report at `docs/milestones/milestone-5-report.md`.
 Add a concise, factual entry at the top of your **`CHANGELOG.md`**:
 
 ```markdown
